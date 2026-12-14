@@ -4,4 +4,4 @@
 - 💞️ I’m not looking to collaborate on anything right now
 - 📫 How to reach me sukritb2005@gmail.com
 - 😄 Pronouns: He/Him
-- ⚡ Fun fact: I'm kinda weird
+- ⚡ Fun fact: Not a fun fact, I'm just kinda weird
